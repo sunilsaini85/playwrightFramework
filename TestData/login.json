@@ -1,0 +1,28 @@
+{
+  "test_cases": [
+    {
+      "name": "invalid-username-and-password",
+      "username": "wrongUser",
+      "password": "wrong123",
+      "expected_result": "Invalid credentials"
+    },
+    {
+      "name": "incorrect-password",
+      "username": "Admin",
+      "password": "badPassword",
+      "expected_result": "Invalid credentials"
+    },
+    {
+      "name": "missing-username",
+      "username": "",
+      "password": "admin123",
+      "expected_result": "Required"
+    },
+    {
+      "name": "valid-credentials",
+      "username": "Admin",
+      "password": "admin123",
+      "expected_result": "Dashboard"
+    }
+  ]
+}

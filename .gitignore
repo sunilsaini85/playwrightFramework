@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+.env
+.env.*
+pytest_html_report.html
+output.json
+archive/
+test-results/
+playwright-report/
